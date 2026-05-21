@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="main_container">
+        <section id="container">
+            <form id="form_card" name="form_card">
+                <select name="bank">
+                    <option value="sberbank">Сбербанк</option>
+                    <option value="t-bank">Т-банк</option>
+                    <option value="alpha-bank">Альфа-банк</option>
+                    <option value="raifaizen-bank">Райфайзен-банк</option>
+                    <option value="vtb">ВТБ</option>
+                </select>
+                <select name="type">
+                    <option value="mastercard">Mastercard</option>
+                    <option value="visa">Visa</option>
+                    <option value="unionpay">UnionPay</option>
+                </select>
+                <input type="text" name="number" class="number" maxlength="16" placeholder="Номер карты (16 цифр)">
+                <input type="text" name="holder" maxlength="25" placeholder="Имя держателя карты">
+                <input type="text" name="year" maxlength="4" placeholder="Месяц/год окончания">
+                <button class="submit_button" type="submit" name="submit_button">Отправить</button>
+            </form>
+
+            <div id="div_card">
+                <div class="card">
+                    <div class="bank_img">
+                        <img src="https://i.sstatic.net/qxzCM.jpg">
+                    </div>
+                    <div class="payment_img">
+                        <img src="https://i.sstatic.net/qxzCM.jpg">
+                    </div>
+                    <div class="chip">
+                        <img src="https://www.shutterstock.com/image-illustration/credit-card-chip-silver-isolated-600nw-490291144.jpg">
+                    </div>
+                    <div class="number_card">
+                        <p class="number-card-part p1"></p>
+                        <p class="number-card-part p2"></p>
+                        <p class="number-card-part p3"></p>
+                        <p class="number-card-part p4"></p>
+                    </div>
+                    <div class="card_holder"></div>
+                    <div class="card_year"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="table_section">
+            <table id="table">
+                <thead>
+                    <tr>
+                        <th scope="col">name</th>
+                        <th>data</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>банк</th>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <th>тип</th>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <th>номер карты</th>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <th>владелец</th>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <th>месяц/год окончания</th>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
